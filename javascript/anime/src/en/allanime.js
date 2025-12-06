@@ -1,7 +1,7 @@
 const mangayomiSources = [{
     "name": "AllAnime",
     "lang": "en",
-    "baseUrl": "https://allanime.to",
+    "baseUrl": "https://allmanga.to",
     "apiUrl": "https://api.allanime.day/api",
     "iconUrl": "https://raw.githubusercontent.com/Schnitzel5/sugoi-modules/main/javascript/icon/en.allanime.png",
     "typeSource": "single",
